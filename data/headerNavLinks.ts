@@ -3,6 +3,7 @@ const headerNavLinks = [
   { href: '/blog', title: 'Blog' },
   { href: '/tags', title: 'Tags' },
   // { href: '/projects', title: 'Projects' },
+  { href: '/portfolio', title: 'Portfolio' },
   { href: '/speaking', title: 'Speaking' },
   { href: '/about', title: 'About' },
   // {
