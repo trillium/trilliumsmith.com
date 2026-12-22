@@ -37,6 +37,9 @@ const portfolioData: PortfolioProject[] = [
     stack: ['Go', 'TypeScript', 'Talon Voice'],
     href: 'https://github.com/trillium/parlay',
     linkLabel: 'See the code',
+    imgSrc: '/static/images/portfolio/parlay-diagram.webp',
+    imgAlt:
+      'A diagram of Parlay: a phone sends spoken messages to the Parlay server, which gives each coding agent its own chat channel',
     writeUp: {
       href: '/blog/parlay-a-chat-server-for-your-ai-agents',
       label: 'Read how I built it',
