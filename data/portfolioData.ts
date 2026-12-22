@@ -31,6 +31,18 @@ const portfolioData: PortfolioProject[] = [
     imgAlt: 'The Barterboo home page headline, Trade skills, help each other',
   },
   {
+    title: 'Parlay',
+    description:
+      'Talk to your coding agents from your phone: each long-running agent gets its own chat, and you can drive it by voice. It is the project behind my Voice First talk at AI Tinkerers Los Angeles, and over 350 test files stand behind it.',
+    stack: ['Go', 'TypeScript', 'Talon Voice'],
+    href: 'https://github.com/trillium/parlay',
+    linkLabel: 'See the code',
+    writeUp: {
+      href: '/blog/parlay-a-chat-server-for-your-ai-agents',
+      label: 'Read how I built it',
+    },
+  },
+  {
     title: 'Bellbottom House',
     description:
       'A community house in Westchester, Los Angeles. I built its site: room listings with an availability calendar, booking requests, the housemate application, and alerts that reach the house by Discord, GroupMe, and email.',
