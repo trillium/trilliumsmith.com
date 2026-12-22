@@ -31,8 +31,8 @@ const portfolioData: PortfolioProject[] = [
   {
     title: 'Trillium Massage',
     description:
-      'Booking and business tools for my own massage practice in Los Angeles. Clients book online against live calendar availability, see the service area on a map, and read reviews, and I run the business from an admin dashboard.',
-    stack: ['Next.js', 'TypeScript', 'Supabase', 'MapLibre', 'Tailwind CSS'],
+      'Booking software I built for my own massage practice, now run by five businesses in three industries. Clients book against live calendar availability, each booking is checked for clashes inside a single database transaction, and each business keeps its data in its own separate database schema.',
+    stack: ['Next.js', 'TypeScript', 'Supabase', 'PostgreSQL', 'MapLibre', 'Tailwind CSS'],
     href: 'https://trilliummassage.la',
     imgSrc: '/static/images/portfolio/trillium-massage.webp',
     imgAlt: 'The Trillium Massage home page, Let the spa come to you',
