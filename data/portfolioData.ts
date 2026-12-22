@@ -61,6 +61,14 @@ const portfolioData: PortfolioProject[] = [
     imgAlt: 'The Trillium Massage home page, Let the spa come to you',
     writeUp: { href: '/blog/trillium-massage', label: 'Read how I built it' },
   },
+  {
+    title: 'Beads Bridge',
+    description:
+      'A secure front door that lets ChatGPT, Claude and Gemini work with my private task and note stores. It runs its own OAuth 2.1 sign-in server and an MCP gateway, and the AI assistants I work with go through it every day.',
+    stack: ['TypeScript', 'Express', 'MCP', 'OAuth 2.1'],
+    href: 'https://github.com/trillium/beads-bridge',
+    linkLabel: 'See the code',
+  },
 ]
 
 export default portfolioData
