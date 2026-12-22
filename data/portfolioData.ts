@@ -11,15 +11,6 @@ export interface PortfolioProject {
 // Order is the order shown on /portfolio.
 const portfolioData: PortfolioProject[] = [
   {
-    title: 'RetailTides',
-    description:
-      'A subscription service that emails people before a product category usually drops in price, based on its price history. I built the customer site for Portage Forward AI: free samples, sign-up and accounts, Stripe billing, and the price alert emails.',
-    stack: ['Next.js', 'TypeScript', 'Supabase', 'Stripe', 'Tailwind CSS'],
-    href: 'https://retailtides.com',
-    imgSrc: '/static/images/portfolio/portage-forward.webp',
-    imgAlt: 'The RetailTides home page, offering a free sample or an account',
-  },
-  {
     title: 'Barterboo',
     description:
       'A service-for-service exchange for neighbors in Los Angeles: trade what you can do for what you need, with no money changing hands. I built the listings, trade proposals, messaging, vouches, and invite-only communities.',
