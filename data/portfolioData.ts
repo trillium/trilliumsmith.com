@@ -3,13 +3,24 @@ export interface PortfolioProject {
   description: string
   stack: string[]
   href: string
-  imgSrc: string
-  imgAlt: string
+  // Words on the main link. Defaults to "Visit the site"; a code repository says "See the code".
+  linkLabel?: string
+  // A card can go without a picture until a screenshot exists.
+  imgSrc?: string
+  imgAlt?: string
   writeUp?: { href: string; label: string }
 }
 
 // Order is the order shown on /portfolio.
 const portfolioData: PortfolioProject[] = [
+  {
+    title: 'Person Blur',
+    description:
+      'Background blur for live video that does 86% less work per frame than where it started, with identical output. A Rust library with a GPU path and a matching CPU path, shipped as a video filter for OBS Studio, and every pull request is timed on a real Apple machine before it lands.',
+    stack: ['Rust', 'wgpu', 'C API', 'OBS Studio'],
+    href: 'https://github.com/trillium/person-blur',
+    linkLabel: 'See the code',
+  },
   {
     title: 'Barterboo',
     description:
