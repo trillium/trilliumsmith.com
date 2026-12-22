@@ -5,7 +5,8 @@ import portfolioData from '@/data/portfolioData'
 
 export const metadata = genPageMetadata({
   title: 'Portfolio',
-  description: "Live sites and apps I've built for clients and for my own business.",
+  description:
+    "Live sites and apps I've built for clients and for my own business, and open-source tools I build and use every day.",
 })
 
 export default function PortfolioPage() {
@@ -16,7 +17,8 @@ export default function PortfolioPage() {
           Portfolio
         </h1>
         <p className="text-lg leading-7 text-gray-500 dark:text-gray-400">
-          Paid work: live sites and apps I've built for clients and for my own business.
+          Live sites and apps I've built for clients and for my own business, and open-source tools
+          I build and use every day.
         </p>
       </div>
       <ul className="grid gap-8 py-12 md:grid-cols-2">
@@ -25,16 +27,18 @@ export default function PortfolioPage() {
             key={project.href}
             className="flex flex-col overflow-hidden rounded-md border-2 border-gray-200 border-opacity-60 dark:border-gray-700"
           >
-            {/* The title link below is the one a keyboard or screen reader reaches; this one only widens the click target. */}
-            <Link href={project.href} aria-hidden="true" tabIndex={-1}>
-              <Image
-                src={project.imgSrc}
-                alt={project.imgAlt}
-                width={1280}
-                height={720}
-                className="aspect-video h-auto w-full object-cover object-top"
-              />
-            </Link>
+            {project.imgSrc ? (
+              // The title link below is the one a keyboard or screen reader reaches; this one only widens the click target.
+              <Link href={project.href} aria-hidden="true" tabIndex={-1}>
+                <Image
+                  src={project.imgSrc}
+                  alt={project.imgAlt ?? ''}
+                  width={1280}
+                  height={720}
+                  className="aspect-video h-auto w-full object-cover object-top"
+                />
+              </Link>
+            ) : null}
             <div className="flex flex-1 flex-col p-6">
               <h2 className="text-2xl font-bold leading-8 tracking-tight text-gray-900 dark:text-gray-100">
                 <Link href={project.href}>{project.title}</Link>
@@ -60,7 +64,7 @@ export default function PortfolioPage() {
                   href={project.href}
                   className="text-base font-medium leading-6 text-primary-500 hover:text-primary-600 dark:hover:text-primary-400"
                 >
-                  Visit the site&nbsp;&rarr;
+                  {project.linkLabel ?? 'Visit the site'}&nbsp;&rarr;
                 </Link>
                 {project.writeUp ? (
                   <Link
