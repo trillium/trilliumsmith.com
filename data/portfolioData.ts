@@ -20,6 +20,9 @@ const portfolioData: PortfolioProject[] = [
     stack: ['Rust', 'wgpu', 'C API', 'OBS Studio'],
     href: 'https://github.com/trillium/person-blur',
     linkLabel: 'See the code',
+    imgSrc: '/static/images/portfolio/person-blur-split.webp',
+    imgAlt:
+      'A speaker on video, the left half as filmed and the right half with the background blurred by Person Blur',
   },
   {
     title: 'Barterboo',
