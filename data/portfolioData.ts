@@ -3,8 +3,11 @@ export interface PortfolioProject {
   description: string
   stack: string[]
   href: string
-  imgSrc: string
-  imgAlt: string
+  // Words on the main link. Defaults to "Visit the site"; a code repository says "See the code".
+  linkLabel?: string
+  // A card can go without a picture until a screenshot exists.
+  imgSrc?: string
+  imgAlt?: string
   writeUp?: { href: string; label: string }
 }
 
@@ -18,6 +21,18 @@ const portfolioData: PortfolioProject[] = [
     href: 'https://barterboo.com',
     imgSrc: '/static/images/portfolio/barterboo.webp',
     imgAlt: 'The Barterboo home page headline, Trade skills, help each other',
+  },
+  {
+    title: 'Parlay',
+    description:
+      'Talk to your coding agents from your phone: each long-running agent gets its own chat, and you can drive it by voice. It is the project behind my Voice First talk at AI Tinkerers Los Angeles, and over 350 test files stand behind it.',
+    stack: ['Go', 'TypeScript', 'Talon Voice'],
+    href: 'https://github.com/trillium/parlay',
+    linkLabel: 'See the code',
+    writeUp: {
+      href: '/blog/parlay-a-chat-server-for-your-ai-agents',
+      label: 'Read how I built it',
+    },
   },
   {
     title: 'Bellbottom House',
