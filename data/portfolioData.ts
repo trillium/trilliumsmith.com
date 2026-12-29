@@ -68,6 +68,9 @@ const portfolioData: PortfolioProject[] = [
     stack: ['TypeScript', 'Express', 'MCP', 'OAuth 2.1'],
     href: 'https://github.com/trillium/beads-bridge',
     linkLabel: 'See the code',
+    imgSrc: '/static/images/portfolio/beads-bridge-diagram.webp',
+    imgAlt:
+      'A diagram of Beads Bridge: AI assistants reach a tool gateway and task stores only through its OAuth-protected front door',
   },
 ]
 
