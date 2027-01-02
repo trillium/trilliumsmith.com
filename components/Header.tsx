@@ -22,10 +22,10 @@ const Header = () => {
         <Link href="/" aria-label={siteMetadata.headerTitle}>
           <div className="flex items-center justify-between">
             <div className="mr-3">
-              <Logo className="h-16 max-[375px]:h-14" />
+              <Logo className="h-16 max-[374px]:h-14" />
             </div>
             {typeof siteMetadata.headerTitle === 'string' ? (
-              <div className="block h-6 whitespace-nowrap text-2xl font-semibold max-[375px]:text-xl">
+              <div className="block h-6 whitespace-nowrap text-2xl font-semibold max-[374px]:text-xl">
                 {siteMetadata.headerTitle}
               </div>
             ) : (
@@ -35,7 +35,7 @@ const Header = () => {
         </Link>
         {siteMetadata.openToWork && <OpenToWorkBadge />}
       </div>
-      <div className="flex items-center space-x-4 leading-5 max-[375px]:space-x-2">
+      <div className="flex items-center space-x-4 leading-5 max-[374px]:space-x-2">
         {/* The site name and these links need a window of about 730px, so they show from md.
             MobileNav's button must hide at the same breakpoint, or a width has both or neither. */}
         <div className="no-scrollbar hidden items-center space-x-4 overflow-x-auto pr-2 md:flex md:space-x-6">
