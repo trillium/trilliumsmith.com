@@ -9,9 +9,14 @@ import { sortPosts } from 'pliny/utils/contentlayer.js'
 
 const outputFolder = process.env.EXPORT ? 'out' : 'public'
 
+// The doubled slash is deliberate: these ids were first published with it, and a
+// feed reader shows a post as new when its id changes. isPermaLink="false" keeps
+// readers from opening the id as an address; they use <link> instead.
+const postGuid = (config, post) => `${config.siteUrl}//blog/${post.slug}`
+
 const generateRssItem = (config, post) => `
   <item>
-    <guid>${config.siteUrl}/blog/${post.slug}</guid>
+    <guid isPermaLink="false">${postGuid(config, post)}</guid>
     <title>${escape(post.title)}</title>
     <link>${config.siteUrl}/blog/${post.slug}</link>
     ${post.summary && `<description>${escape(post.summary)}</description>`}
