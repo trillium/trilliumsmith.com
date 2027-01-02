@@ -57,7 +57,7 @@ async function generateRSS(config, allBlogs, page = 'feed.xml') {
       )
       // The dev server counts drafts in tag-data.json, so a tag can have no published post.
       if (filteredPosts.length === 0) continue
-      const rss = generateRss(config, filteredPosts, `tags/${tag}/${page}`)
+      const rss = generateRss(config, sortPosts(filteredPosts), `tags/${tag}/${page}`)
       const rssPath = path.join(outputFolder, 'tags', tag)
       mkdirSync(rssPath, { recursive: true })
       writeFileSync(path.join(rssPath, page), rss)
