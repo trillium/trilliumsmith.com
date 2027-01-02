@@ -14,16 +14,18 @@ const Header = () => {
     headerClass += ' sticky top-0 z-50'
   }
 
+  // The logo, name and buttons need a 368px window at full size, so they tighten below 375px to
+  // fit a 320px phone.
   return (
     <header className={headerClass}>
       <div className="flex flex-row items-center">
         <Link href="/" aria-label={siteMetadata.headerTitle}>
           <div className="flex items-center justify-between">
             <div className="mr-3">
-              <Logo className="h-16" />
+              <Logo className="h-16 max-[374px]:h-14" />
             </div>
             {typeof siteMetadata.headerTitle === 'string' ? (
-              <div className="block h-6 whitespace-nowrap text-2xl font-semibold">
+              <div className="block h-6 whitespace-nowrap text-2xl font-semibold max-[374px]:text-xl">
                 {siteMetadata.headerTitle}
               </div>
             ) : (
@@ -33,8 +35,10 @@ const Header = () => {
         </Link>
         {siteMetadata.openToWork && <OpenToWorkBadge />}
       </div>
-      <div className="flex items-center space-x-4 leading-5">
-        <div className="no-scrollbar hidden items-center space-x-4 overflow-x-auto pr-2 sm:flex sm:space-x-6">
+      <div className="flex items-center space-x-4 leading-5 max-[374px]:space-x-2">
+        {/* The site name and these links need a window of about 730px, so they show from md.
+            MobileNav's button must hide at the same breakpoint, or a width has both or neither. */}
+        <div className="no-scrollbar hidden items-center space-x-4 overflow-x-auto pr-2 md:flex md:space-x-6">
           {headerNavLinks
             .filter((link) => link.href !== '/')
             .map((link) => (
