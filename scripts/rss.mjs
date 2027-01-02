@@ -47,7 +47,11 @@ async function generateRSS(config, allBlogs, page = 'feed.xml') {
 
   if (publishPosts.length > 0) {
     for (const tag of Object.keys(tagData)) {
-      const filteredPosts = allBlogs.filter((post) => post.tags.map((t) => slug(t)).includes(tag))
+      const filteredPosts = allBlogs.filter(
+        (post) => post.draft !== true && post.tags.map((t) => slug(t)).includes(tag),
+      )
+      // The dev server counts drafts in tag-data.json, so a tag can have no published post.
+      if (filteredPosts.length === 0) continue
       const rss = generateRss(config, filteredPosts, `tags/${tag}/${page}`)
       const rssPath = path.join(outputFolder, 'tags', tag)
       mkdirSync(rssPath, { recursive: true })
