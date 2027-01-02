@@ -11,7 +11,8 @@ const siteMetadata = {
   description: 'Musings of a self-taught software engineer',
   language: 'en-us',
   theme: 'system', // system, dark or light
-  siteUrl: 'https://trilliumsmith.com/',
+  // No trailing slash: callers append a path that starts with one.
+  siteUrl: 'https://trilliumsmith.com',
   siteRepo: 'https://github.com/trillium/trilliumsmith.com',
   siteLogo: `${process.env.BASE_PATH || ''}/static/images/logo.png`,
   socialBanner: `${process.env.BASE_PATH || ''}/static/images/twitter-card.png`,
