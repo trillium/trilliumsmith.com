@@ -34,7 +34,9 @@ const Header = () => {
         {siteMetadata.openToWork && <OpenToWorkBadge />}
       </div>
       <div className="flex items-center space-x-4 leading-5">
-        <div className="no-scrollbar hidden items-center space-x-4 overflow-x-auto pr-2 sm:flex sm:space-x-6">
+        {/* The site name and these links need a window of about 730px, so they show from md.
+            MobileNav's button must hide at the same breakpoint, or a width has both or neither. */}
+        <div className="no-scrollbar hidden items-center space-x-4 overflow-x-auto pr-2 md:flex md:space-x-6">
           {headerNavLinks
             .filter((link) => link.href !== '/')
             .map((link) => (
