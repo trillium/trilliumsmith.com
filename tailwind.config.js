@@ -101,6 +101,8 @@ module.exports = {
             },
             code: {
               color: theme('colors.indigo.500'),
+              // A command or address in a sentence has no space to wrap at and can be wider than a phone.
+              overflowWrap: 'break-word',
             },
           },
         },

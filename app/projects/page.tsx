@@ -1,6 +1,6 @@
-import projectsData from '@/data/projectsData'
-import Card from '@/components/Card'
 import { genPageMetadata } from 'app/seo'
+import Card from '@/components/Card'
+import projectsData from '@/data/projectsData'
 
 export const metadata = genPageMetadata({ title: 'Projects' })
 
@@ -17,7 +17,9 @@ export default function Projects() {
           </p>
         </div>
         <div className="container py-12">
-          <div className="-m-4 flex flex-wrap">
+          {/* Below sm the page has only 4px of side padding, too little to absorb a -16px margin, so
+              there neither this row nor Card has side space of its own. */}
+          <div className="-my-4 flex flex-wrap sm:-m-4">
             {projectsData.map((d) => (
               <Card
                 key={d.title}
